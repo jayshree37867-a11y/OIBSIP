@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    color: #222;
+}
+
+/* Navigation Bar */
+nav {
+    position: sticky;
+    top: 0;
+    background: #ffffff;
+    padding: 12px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav h2 {
+    color: #2563eb;
+    font-size: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+/* Home Section */
+#home {
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    padding: 55px 20px;
+    text-align: center;
+}
+
+#home h1 {
+    font-size: 28px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+#home p {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Other Sections */
+section {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #2563eb;
+}
+
+section p {
+    font-size: 13px;
+}
+
+/* Button */
+button {
+    padding: 9px 18px;
+    font-size: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+/* Footer */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
